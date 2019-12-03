@@ -9,6 +9,7 @@
 1. *Fetch*ボタンが*Pull*に変わったら、ボタンをクリック。*Fetch*のままなら次へ
 1. *Current branch*ボタンをクリックして、一番下の*Choose a branch to merge into master*ボタンをクリック
 1. *upstream/master*をクリックして選択したら、青い*Merge*ボタンをクリック
+1. 右上のボタンが*Push*に変わったら、クリックして、マージした内容をoriginにプッシュ
 
 以上で、最新のプログラムに更新が完了。引き続き、データを更新する。
 
